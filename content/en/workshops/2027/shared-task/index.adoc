@@ -10,7 +10,7 @@ contributors: []
 
 == Cultural and Linguistic Understanding across Turkic Languages
 
-The SIGTURK 2027 shared task evaluates cultural and linguistic understanding in five Turkic languages written in three scripts.
+The SIGTURK 2027 shared task evaluates cultural and linguistic understanding in four Turkic languages written in two scripts.
 It has two tracks, Text / LLM and Vision / VLM. Teams may enter either track or both.
 
 [cols="2,1",options="header"]
@@ -20,7 +20,6 @@ It has two tracks, Text / LLM and Vision / VLM. Teams may enter either track or 
 | Azerbaijani | `az-Latn`
 | Uzbek | `uz-Latn`
 | Kazakh | `kk-Cyrl`
-| Uyghur | `ug-Arab`
 |===
 
 == Tracks and Tasks
