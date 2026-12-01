@@ -69,7 +69,7 @@ On the Text leaderboard, the Culture Score combines T1 and T2; T3 and T4 are rep
 | Large | P > 30B | P > 30B
 |===
 
-The leaderboards will be published on this page.
+The leaderboards will be hosted on Codabench; the link will be added here.
 
 == How to Participate
 
