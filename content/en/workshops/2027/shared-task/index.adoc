@@ -69,7 +69,7 @@ On the Text leaderboard, the Culture Score combines T1 and T2; T3 and T4 are rep
 | Large | P > 30B | P > 30B
 |===
 
-Task examples and the leaderboards are at https://sigturk2027.github.io/[sigturk2027.github.io].
+The leaderboards will be published on this page.
 
 == How to Participate
 
@@ -109,6 +109,3 @@ Evren Ayberk Munis, Politecnico di Torino +
 
 For any questions regarding the shared task, please contact:
 mailto:nlp@ceng.metu.edu.tr[nlp@ceng.metu.edu.tr]
-
-Task specifications, evaluation tools, and release updates are published in the
-https://github.com/SIGTURK2027/sigturk2027.github.io[project repository].
