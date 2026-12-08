@@ -94,7 +94,8 @@ reasoning, reading comprehension, and cross-lingual cultural
 understanding across diverse Turkic languages and varieties.
 
 Languages, tracks, rules, evaluation, and the timeline are on the
-link:/workshops/2027/shared-task/[Shared Task] page.
+link:/workshops/2027/shared-task/[Shared Task] page
+(short link: https://sigturk27task.metu.edu.tr[sigturk27task.metu.edu.tr]).
 
 == Submissions
 

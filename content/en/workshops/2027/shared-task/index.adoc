@@ -13,6 +13,8 @@ contributors: []
 The SIGTURK 2027 shared task evaluates cultural and linguistic understanding in four Turkic languages written in two scripts.
 It has two tracks, Text / LLM and Vision / VLM. Teams may enter either track or both.
 
+Short link to this page: https://sigturk27task.metu.edu.tr[sigturk27task.metu.edu.tr]
+
 [cols="2,1",options="header"]
 |===
 | Language | Code
