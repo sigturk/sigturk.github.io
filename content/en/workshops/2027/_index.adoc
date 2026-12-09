@@ -181,10 +181,13 @@ Jonne Sälevä, Brandeis University, United States +
 *Mete Ismayilzada*, EPFL +
 *Amr Keleg*, MBZUAI +
 *Orken Mamyrbayev*, Institute of Information and Computational Technologies +
+*Kemal Oflazer*, Carnegie Mellon University +
 *Adnan Öztürel*, Google +
 *Anar Rzayev*, Institute of Science and Technology Austria (ISTA) +
+*Gözde Gül Şahin*, Friedrich-Alexander-Universität +
 *Lütfi Kerem Şenel*, TNG Technology Consulting +
 *Alymzhan Toleu*, Institute of Information and Computational Technologies +
+*Onur Varol*, Sabancı University +
 *Reyyan Yeniterzi*, GenAIus Technologies +
 *Süveyda Yeniterzi*, GenAIus Technologies +
 *Kerem Zaman*, UNC-Chapel Hill
