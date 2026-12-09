@@ -167,6 +167,28 @@ Jonne Sälevä, Brandeis University, United States +
 Çağrı Toraman, Middle East Technical University, Türkiye +
 İlker Kesen, Humboldt-Universität zu Berlin, Germany
 
+*Program Committee:*
+
+*Emre Can Açıkgöz*, University of Illinois Urbana-Champaign +
+*Necva Bölücü*, CSIRO +
+*Nimet Beyza Bozdağ*, University of Illinois Urbana-Champaign +
+*Çağrı Çöltekin*, University of Tübingen +
+*Gülşen Eryiğit*, Istanbul Technical University +
+*Gizem Gezici*, Scuola Normale Superiore +
+*Onur Güngör*, Udemy +
+*Tunga Güngör*, Boğaziçi University +
+*Jafar Isbarov*, Virginia Tech +
+*Mete Ismayilzada*, EPFL +
+*Amr Keleg*, MBZUAI +
+*Orken Mamyrbayev*, Institute of Information and Computational Technologies +
+*Adnan Öztürel*, Google +
+*Anar Rzayev*, Institute of Science and Technology Austria (ISTA) +
+*Lütfi Kerem Şenel*, TNG Technology Consulting +
+*Alymzhan Toleu*, Institute of Information and Computational Technologies +
+*Reyyan Yeniterzi*, GenAIus Technologies +
+*Süveyda Yeniterzi*, GenAIus Technologies +
+*Kerem Zaman*, UNC-Chapel Hill
+
 == Contact
 
 For questions, email mailto:sigturk2027-organizers@googlegroups.com[sigturk2027-organizers@googlegroups.com].
