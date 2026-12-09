@@ -50,7 +50,7 @@ communities to advance NLP methods and tools across Turkic languages.
 |===
 | Event | Date
 | Direct paper submission deadline | April 28, 2027
-| ARR commitment deadline | April 28, 2027
+| ARR commitment deadline | May 12, 2027
 | Notification of acceptance | May 26, 2027
 | Camera-ready submission deadline | June 16, 2027
 | Workshop | August 18 or 19, 2027 (TBA)
@@ -169,5 +169,5 @@ Jonne Sälevä, Brandeis University, United States +
 
 == Contact
 
-For questions, email mailto:sigturk.secretary@gmail.com[sigturk.secretary@gmail.com].
+For questions, email mailto:sigturk2027-organizers@googlegroups.com[sigturk2027-organizers@googlegroups.com].
 For general SIGTURK news, see http://sigturk.org[sigturk.org].
