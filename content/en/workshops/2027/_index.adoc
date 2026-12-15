@@ -170,24 +170,31 @@ Jonne Sälevä, Brandeis University, United States +
 *Program Committee:*
 
 *Emre Can Açıkgöz*, University of Illinois Urbana-Champaign +
+*Ansar Aynetdinov*, Humboldt-Universität zu Berlin +
 *Necva Bölücü*, CSIRO +
 *Nimet Beyza Bozdağ*, University of Illinois Urbana-Champaign +
 *Çağrı Çöltekin*, University of Tübingen +
+*Gulnura Dzhumalieva*, Kyrgyz-Turkish Manas University +
 *Gülşen Eryiğit*, Istanbul Technical University +
 *Gizem Gezici*, Scuola Normale Superiore +
 *Onur Güngör*, Udemy +
 *Tunga Güngör*, Boğaziçi University +
+*Kilichbek Haydarov*, KAUST +
 *Jafar Isbarov*, Virginia Tech +
 *Mete Ismayilzada*, EPFL +
 *Amr Keleg*, MBZUAI +
+*Elmurod Kuriyozov*, Urgench State University +
 *Orken Mamyrbayev*, Institute of Information and Computational Technologies +
 *Kemal Oflazer*, Carnegie Mellon University +
+*Daniil Orel*, MBZUAI +
 *Adnan Öztürel*, Google +
 *Anar Rzayev*, Institute of Science and Technology Austria (ISTA) +
+*Ilshat Saetov*, EHESS +
 *Gözde Gül Şahin*, Friedrich-Alexander-Universität +
 *Lütfi Kerem Şenel*, TNG Technology Consulting +
 *Alymzhan Toleu*, Institute of Information and Computational Technologies +
 *Onur Varol*, Sabancı University +
+*Jonathan Washington*, Swarthmore College +
 *Reyyan Yeniterzi*, GenAIus Technologies +
 *Süveyda Yeniterzi*, GenAIus Technologies +
 *Kerem Zaman*, UNC-Chapel Hill
