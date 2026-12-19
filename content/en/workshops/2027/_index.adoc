@@ -182,6 +182,7 @@ Jonne Sälevä, Brandeis University, United States +
 *Kilichbek Haydarov*, KAUST +
 *Jafar Isbarov*, Virginia Tech +
 *Mete Ismayilzada*, EPFL +
+*Sardana Ivanova*, Independent researcher +
 *Amr Keleg*, MBZUAI +
 *Elmurod Kuriyozov*, Urgench State University +
 *Orken Mamyrbayev*, Institute of Information and Computational Technologies +
